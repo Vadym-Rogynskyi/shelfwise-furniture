@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shelfwise</title>
+<meta name="description" content="One shelf system, any wall. Click cells into shelves, doors, drawers and desks, and get the cut list with it.">
+<meta property="og:title" content="Shelfwise">
+<meta property="og:description" content="One shelf system, any wall. Click cells into shelves, doors, drawers and desks, and get the cut list with it.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/shelfwise-furniture/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/shelfwise-furniture/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2456E6">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="t"><h1>Shelfwise</h1><p>Pick a piece, then tap the wall. It clips together with the same two connectors, always.</p></header><section class="w"><svg id="rm" viewBox="0 0 1000 640" role="group" aria-label="Your wall"></svg><div class="k"><h3>Piece</h3><div class="sw" id="ty"></div><h3>Wood</h3><div class="sw" id="mt"></div><h3>Doors and drawers</h3><div class="sw" id="fc"></div><label>Columns<input type="range" id="co" min="2" max="8"></label><label>Rows<input type="range" id="ro" min="2" max="6"></label><p id="al" aria-live="polite"></p><button class="bt" id="rn">Surprise me</button><button class="bt" id="cp">Copy link</button></div></section><section class="p"><div><h2 id="tt"></h2><p id="td" style="margin-top:14px;font-size:20px"></p><button class="bt" style="background:#fff;color:var(--b);margin-top:18px" onclick="print()">Print the plan</button></div><table id="tb"></table></section><section class="s"><h2>Start from one of these</h2><div id="pr"></div></section><footer>Shelfwise is a fictional furniture company, made as a design concept. Nothing is for sale.</footer>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
